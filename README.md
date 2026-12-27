@@ -62,3 +62,4 @@ Spend the first week on keyboard shortcuts and the Smart Tool, not plugins. Set 
 Avid Pro Tools is a trademark of Avid Technology, Inc. This page is an independent commentary and is not affiliated with, endorsed by, or sponsored by Avid. Feature names and behavior are described from a practitioner's experience and may change between versions.
 
 <!-- m:e11e985de1 -->
+
